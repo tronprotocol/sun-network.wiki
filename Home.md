@@ -1,3 +1,3 @@
 Welcome to the sun-network wiki!
 
-For documentation, please visit [sun-network](http://47.252.84.158:8080/).
+For documentation, please visit [sun-network](https://tronprotocol.github.io/sun-network/).
